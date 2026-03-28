@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HD</title>
+
+<style>
+body{
+    margin: 0;
+    background: rgb(0, 0, 0);
+     background-image: url(../../img/hd/4.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+
+.menu{
+    position: relative;
+    width: 100vw;
+    max-width: 1900px;
+    margin: auto;
+}
+
+
+iframe{
+    position: absolute;
+    margin-top: 16%;
+    margin-left: 12%;
+    object-fit: cover; 
+    border-radius: 50px;
+}
+
+
+.btn{
+    position: absolute;
+    background: rgb(255, 0, 0); 
+    padding: 10px;
+}
+
+.voltar{
+
+    height: 20%;
+    border-radius: 20px;
+    margin-left: 55.8%;
+    margin-top: 31.3%;
+}
+
+img{
+    position: absolute;
+    top: 0;
+    left: -18%;;
+    width: 100%;
+    margin-top: 2%;
+    pointer-events: none; 
+}
+iframe{ z-index: 1; }
+img{ z-index: 2; }
+.btn{ z-index: 3; }
+</style>
+</head>
+
+<body>
+  <div class="menu">
+    <iframe width="649" height="481" src="https://www.youtube.com/embed/ZTKCxv1U_7w?si=yepbROh042CPZEl7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <img src="../../img/hd/10.png" alt="">
+    <a href="../DMC1/dmc.html" class="btn voltar"></a>
+  </div>
+</body>
+</html>

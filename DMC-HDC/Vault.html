@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HD</title>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Mr+Dafoe&display=swap');
+body{
+    margin: 0;
+    background: rgb(0, 0, 0);
+     background-image: url(img/Artes\ conceituais-Vault.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.menu{
+    position: relative;
+    width: 100vw;
+    max-width: 1900px;
+    margin: auto;
+}
+
+.fundo{
+    opacity: 0.0;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.btn{
+    position: absolute;
+    background: rgba(255, 0, 0, 0); 
+}
+
+
+.titulo{
+    top: 5%;
+    left: 30%;
+    width: 23%;
+    height: 12%;
+    text-align: center;
+
+    color: rgb(29, 29, 29);
+     text-shadow: 
+    0 0 7px #ff0000,
+    0 0 10px #ff0000,
+    0 0 21px #000000,
+    0 0 42px rgb(0, 0, 0), 
+    0 0 82px rgb(0, 0, 0),
+    0 0 92px rgb(255, 0, 0);
+    text-align: center;
+    background-color: #00000000;
+    letter-spacing: 3px;
+    position: absolute;
+    text-decoration:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+    font-size: 25px;
+
+}
+
+.L1{
+    top: 40%;
+    left: 11%;
+    width: 5%;
+    height: 8%;
+}.L1:hover{cursor:crosshair;}
+
+.imgL1{
+    
+    width: 150%;
+    height: 90%;
+}
+.dmc1{
+    top: 24.5%;
+    left: 17.5%;
+    width: 11%;
+    height: 8%;
+}.dmc1:hover{cursor:crosshair;}
+
+.dmc2{
+    top: 24.5%;
+    left: 30%;
+    width: 12%;
+    height: 8%;
+}.dmc2:hover{cursor:crosshair;}
+
+.dmc3{
+    top: 24.5%;
+    left: 42.5%;
+    width: 12.5%;
+    height: 8%;
+}.dmc3:hover{cursor:crosshair;}
+
+.bonus{
+    top: 24.5%;
+    left: 56.5%;
+    width: 11%;
+    height: 8%;
+
+    color: rgb(29, 29, 29);
+     text-shadow: 
+    0 0 7px #ff0000,
+    0 0 10px #ff0000,
+    0 0 21px #000000,
+    0 0 42px rgb(0, 0, 0), 
+    0 0 82px rgb(0, 0, 0),
+    0 0 92px rgb(255, 0, 0);
+    text-align: center;
+    background-color: #00000000;
+    font-size: 40px;
+    letter-spacing: 3px;
+    position: absolute;
+    text-decoration:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+}.bonus:hover{cursor:crosshair;}
+
+.R1{
+    top: 39%;
+    left: 68%;
+    width: 5%;
+    height: 8%;
+}.R1:hover{cursor:crosshair;}
+
+.imgR1{
+    width: 150%;
+    height: 120%;
+}
+
+.voltar{
+    top: 87%;
+    right: 3%;
+    width: 16%;
+    height: 9%;
+}.voltar:hover{cursor:crosshair;}
+
+button {
+  border: none; 
+}
+.dmc1:active, .dmc2:active,.dmc3:active,.bonus:active{
+border-bottom: solid 2px #ff00006b;
+
+}
+
+</style>
+<script>
+
+</script>
+<body>
+  <div class="menu">
+    <img src="img/Artes conceituais-Vault.png" alt="Menu" class="fundo">
+    
+    <a class="btn titulo"><h1><i>VAULT - ART</i></h1></a>
+    <button class="btn L1"><img src="img/L1.png" alt="L1" class="imgL1"></button>
+    <button id="dmc" class="btn dmc1"></button>
+    <button class="btn dmc2"></button>
+    <button class="btn dmc3"></button>
+    <button class="btn bonus">Bonus</button>
+    <button class="btn R1"><img src="img/R1.png" alt="R1" class="imgR1"></button>
+    <div class="container-slider">
+        <div class="container-images">
+            <img src="" alt="">
+        </div>
+    </div>
+    <a href="HD.html" class="btn voltar"></a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HD</title>
+</head>
+<style>
+body{
+    margin: 0;
+    background: rgb(0, 0, 0);
+     background-image: url(../../img/hd/3.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.menu{
+    position: relative;
+    width: 100vw;
+    max-width: 1900px;
+    margin: auto;
+}
+
+.fundo{
+    opacity: 0.0;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* botões invisíveis */
+.btn{
+    position: absolute;
+    background: rgba(255, 0, 0, 0); /* deixe visível para ajustar */
+}
+
+/* AJUSTE FINO (EXATO NAS LOGOS) */
+.dmc{
+    top: 32%;
+    left: 30%;
+    
+}.dmc:hover{cursor:crosshair;opacity: 1.0;text-decoration:underline;}
+
+.video{
+    top: 53%;
+    left: 32%;
+}.video:hover{cursor:crosshair;opacity: 1.0;text-decoration:underline;}
+
+.exit{
+    top: 74%;
+    left: 33%;
+}.exit:hover{cursor:crosshair;opacity: 1.0;text-decoration:underline;}
+
+
+a{
+    color: rgba(255, 255, 255, 0.788);
+     text-shadow: 
+    0 0 7px #000000,
+    0 0 10px #ffffff,
+    0 0 21px #ffffff,
+    0 0 42px rgb(0, 0, 0), /* Cor do LED (ex: verde neon) */
+    0 0 82px rgb(0, 0, 0),
+    0 0 92px rgb(0, 0, 0);
+    text-align: center;
+    font-size: 3vh;
+    text-decoration:none;
+    opacity: 0.5;
+
+}
+</style>
+
+<body>
+  <div class="menu">
+    <img src="../../img/Dmc1h.png" alt="Menu" class="fundo">
+    <a href="sobre.html" class="btn dmc">Sobre o Jogo</a>
+    <a href="trailer.html" class="btn video">Trailer</a>
+    <a href="menu.html" class="btn exit">Exit</a>
+  </div>
+</body>
+</html>

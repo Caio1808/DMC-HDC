@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HD</title>
+</head>
+<style>
+body{
+    margin: 0;
+    background: rgb(0, 0, 0);
+     background-image: url(img/1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.menu{
+    position: relative;
+    width: 100vw;
+    max-width: 1900px;
+    margin: auto;
+}
+
+.fundo{
+    opacity: 0.0;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* botões invisíveis */
+.btn{
+    position: absolute;
+    background: rgba(255, 0, 0, 0); /* deixe visível para ajustar */
+}
+
+/* AJUSTE FINO (EXATO NAS LOGOS) */
+.dmc1{
+    top: 13%;
+    left: 25%;
+    width: 23%;
+    height: 12%;
+}.dmc1:hover{cursor:crosshair;}
+
+.dmc2{
+    top: 30%;
+    left: 22%;
+    width: 25%;
+    height: 13%;
+}.dmc2:hover{cursor:crosshair;}
+
+.dmc3{
+    top: 48%;
+    left: 20%;
+    width: 26%;
+    height: 12%;
+}.dmc3:hover{cursor:crosshair;}
+
+.vault{
+    top: 65%;
+    left: 23%;
+    width: 13%;
+    height: 6%;
+}.vault:hover{cursor:crosshair;}
+
+.credits{
+    top: 78%;
+    left: 25%;
+    width: 15%;
+    height: 6%;
+}.credits:hover{cursor:crosshair;}
+
+.voltar{
+    top: 87%;
+    right: 3%;
+    width: 16%;
+    height: 9%;
+}.voltar:hover{cursor:crosshair;}
+
+body:has(.dmc2:hover) {
+  background-image: url(img/2.png);
+}
+body:has(.dmc3:hover) {
+  background-image: url(img/3.png);
+}
+body:has(.vault:hover) {
+  background-image: url(img/4.png);
+}
+body:has(.credits:hover) {
+  background-image: url(img/5.png);
+}
+
+</style>
+
+<body>
+  <div class="menu">
+    <img src="img/Dmc1h.png" alt="Menu" class="fundo">
+    <a href="DMCS/DMC1/menu.html" class="btn dmc1"></a>
+    <a href="DMCS/DMC2/menu.html" class="btn dmc2"></a>
+    <a href="DMCS/DMC3/menu.html" class="btn dmc3"></a>
+    <a href="Vault.html" class="btn vault"></a>
+    <a href="Lady.html" class="btn credits"></a>
+    <a href="indexx.html" class="btn voltar"></a>
+  </div>
+</body>
+</html>
